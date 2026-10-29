@@ -14,10 +14,12 @@ These controls are active while RTS mode is enabled on the Villager Recruits tac
 | Ctrl while selecting | Add to the current selection |
 | Alt while selecting | Remove from the current selection |
 | Tab / Shift + Tab | Select the next / previous squad |
-| Esc | Close the current menu, then clear the selection |
+| Esc | Cancel the current menu or unfinished fire-zone gesture; otherwise close an open picker or clear the selection |
 | F1 | Show or hide the in-game control reference |
 
 The status panel shows the selected infantry, ranged units and cavalry. Click one of those counts to keep only that type selected.
+
+The panel also shows movement, pursuit and failure states for selected recruits. Zooming out shows [tactical symbols](Tactical-symbols); Pick mode restores individual troop dots.
 
 ## Individual recruits
 
@@ -36,7 +38,7 @@ Press **X** or click the spyglass button to toggle Pick mode.
 | 1–9 | Recall a saved selection |
 | Shift + 1–9 | Add a saved selection to the current one |
 
-Control groups last for the current play session.
+Control groups last while you remain in the world. Leaving or disconnecting clears them, the selection and command tools. Closing only the map preserves control groups but cancels unfinished gestures and menus.
 
 ## Orders
 

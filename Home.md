@@ -10,6 +10,8 @@ Recruits RTS Command adds selection, group orders and map objects to the tactica
 
 RTS orders only work when the mod is installed on the server. The normal tactical map remains available on servers without it.
 
+For [0.1.0-beta.3](https://github.com/mess1re/recruitsrtscommand/releases/tag/0.1.0-beta.3), update RTS Command on both the client and server. This version uses command protocol 4; earlier command protocols are incompatible.
+
 ## First order
 
 1. Open the Villager Recruits tactical map.
@@ -22,6 +24,7 @@ Hold Shift while right-clicking to add waypoints. Press F1 while RTS mode is ope
 ## Wiki
 
 - [Controls](Controls)
+- [Tactical symbols](Tactical-symbols)
 - [Orders and formations](Orders-and-formations)
 - [Fire zones](Fire-zones)
 - [Map objects](Map-objects)
