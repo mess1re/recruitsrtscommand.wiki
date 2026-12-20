@@ -44,8 +44,8 @@ Control groups last while you remain in the world. Leaving or disconnecting clea
 
 | Input | Action |
 | --- | --- |
-| Right-click the ground | Move |
-| Shift + right-click | Add a waypoint |
+| Right-click the ground | Start a new route or replace the current one |
+| Shift + right-click | Append a waypoint to the current route |
 | Right-click an enemy marker | Open the attack menu |
 | H | Halt |
 | R, then right-click | Face a point |

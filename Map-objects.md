@@ -14,6 +14,12 @@ Right-click an object to open its action menu. Disabled actions show why they ar
 
 Some actions need a position on the map. After choosing one, right-click the target point. Left-click or press Esc to cancel it.
 
+## Small Ships
+
+In 0.1.0-beta.4, a ship appears on the map when one of your recruit captains takes the helm. Select the ship marker and **right-click** the water to set a course. **Shift + right-click** adds a waypoint. Press **H** to halt.
+
+If the captain leaves the helm, the route ends. Select the ship again once a captain is steering.
+
 ## Siegeworks
 
 With [Siegeworks](https://github.com/mess1re/siegeworks) installed, its equipment appears as map objects. Available actions depend on ownership, crew and the current state of the equipment. They include movement, crew assignment, ammunition choice, repair, dismantling and placement where applicable.

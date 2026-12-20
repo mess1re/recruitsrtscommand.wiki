@@ -4,13 +4,14 @@ Recruits RTS Command adds selection, group orders and map objects to the tactica
 
 ## Requirements
 
-- Minecraft 1.20.1
-- Forge 47 or later
-- Villager Recruits 1.15.2 or later
+Install [Villager Recruits](https://modrinth.com/mod/villager-recruits) 1.15.2 or newer and RTS Command on both the client and server. If the server has no RTS Command, you can still use the regular Recruits map.
 
-RTS orders only work when the mod is installed on the server. The normal tactical map remains available on servers without it.
+**[0.1.0-beta.3](https://github.com/mess1re/recruitsrtscommand/releases/tag/0.1.0-beta.3)** runs on Minecraft 1.20.1 with Forge 47 or later.
 
-For [0.1.0-beta.3](https://github.com/mess1re/recruitsrtscommand/releases/tag/0.1.0-beta.3), update RTS Command on both the client and server. This version uses command protocol 4; earlier command protocols are incompatible.
+**0.1.0-beta.4 (in development)** requires [Architectury API](https://modrinth.com/mod/architectury-api) on both loaders.
+
+- Minecraft 1.20.1 with Forge 47.4.10+ and Architectury API 9.2.14+
+- Minecraft 1.21.1 with NeoForge 21.1 and Architectury API 13.0.11+
 
 ## First order
 
@@ -19,7 +20,7 @@ For [0.1.0-beta.3](https://github.com/mess1re/recruitsrtscommand/releases/tag/0.
 3. Click one of your squad markers.
 4. Right-click the map to move the selected recruits.
 
-Hold Shift while right-clicking to add waypoints. Press F1 while RTS mode is open to show the control reference.
+Use **Shift + right-click** for each [additional waypoint](Orders-and-formations#movement). Press F1 while RTS mode is open to show the control reference.
 
 ## Wiki
 

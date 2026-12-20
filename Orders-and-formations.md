@@ -2,7 +2,15 @@
 
 ## Movement
 
-Right-click the map to send the selected recruits to that position. Hold Shift while placing more destinations to build a route. A route holds up to 128 waypoints; additional queued points are ignored until space becomes available.
+A plain right-click replaces the current route. To send a squad across a bridge and on to a village, select the squad and place three points.
+
+1. **Right-click** the near end of the bridge.
+2. **Shift + right-click** the far end.
+3. **Shift + right-click** the village.
+
+If only the last point remains, check that you held Shift for every click after the first. In 0.1.0-beta.3 a delayed map update can also hide queued points. The display fix is in 0.1.0-beta.4.
+
+A route can hold up to 128 waypoints. Once the queue is full, wait for the squad to reach a point before adding another.
 
 Without a formation, the route advances when at least 80% of the commanded troops are within the configured arrival radius of the waypoint. The default radius is 5 blocks, with a minimum of 4 to match Recruits' movement tolerance. The squad centre alone does not count as arrival.
 
