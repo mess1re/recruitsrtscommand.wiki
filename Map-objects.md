@@ -4,7 +4,7 @@ Compatible mods can add controllable objects to the tactical map. An object supp
 
 ## Selecting objects
 
-Click one of your object markers to select it. Shift-drag selection boxes also include your objects. Use Ctrl to add objects to the current selection or Alt to remove them.
+Click one of your object markers to select it. Shift-drag selection boxes also include your objects. Hold Ctrl to add objects. To remove objects, hold Alt while drawing a selection box. Alt-clicking a single marker replaces your selection.
 
 Objects that support movement respond to right-click and Shift + right-click in the same way as recruits. **Halt** is available when the object provides it.
 
@@ -16,7 +16,7 @@ Some actions need a position on the map. After choosing one, right-click the tar
 
 ## Small Ships
 
-In 0.1.0-beta.4, a ship appears on the map when one of your recruit captains takes the helm. Select the ship marker and **right-click** the water to set a course. **Shift + right-click** adds a waypoint. Press **H** to halt.
+In 0.1.0-beta.5, a ship appears on the map when one of your recruit captains takes the helm. Select the ship marker and **right-click** the water to set a course. **Shift + right-click** adds a waypoint. Press **H** to halt.
 
 If the captain leaves the helm, the route ends. Select the ship again once a captain is steering.
 

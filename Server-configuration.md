@@ -30,7 +30,7 @@ Active pursuits recheck current visibility even when the tactical map is closed.
 
 ## Fixed limits
 
-- Up to 128 waypoints per move route.
+- Recruits can follow up to 128 waypoints. Siegeworks engines accept up to 16. You must also be within 200 blocks of the engine to issue orders.
 - Fire-zone radii up to 48 blocks on each axis.
 - Map snapshot requests accepted at most once every 5 server ticks per player.
 - Stalled movement makes up to three recovery attempts and halts after 900 ticks without progress (45 seconds at 20 TPS).

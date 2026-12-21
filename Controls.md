@@ -12,7 +12,7 @@ These controls are active while RTS mode is enabled on the Villager Recruits tac
 | Click your banner | Select the recruits represented by that marker |
 | Shift + click or double-click a banner | Select its whole squad |
 | Ctrl while selecting | Add to the current selection |
-| Alt while selecting | Remove from the current selection |
+| Alt + Shift + left-drag | Remove units and objects inside the box from the selection |
 | Tab / Shift + Tab | Select the next / previous squad |
 | Esc | Cancel the current menu or unfinished fire-zone gesture; otherwise close an open picker or clear the selection |
 | F1 | Show or hide the in-game control reference |
@@ -48,7 +48,7 @@ Control groups last while you remain in the world. Leaving or disconnecting clea
 | Shift + right-click | Append a waypoint to the current route |
 | Right-click an enemy marker | Open the attack menu |
 | H | Halt |
-| R, then right-click | Face a point |
+| R, then right-click | Turn the selected formation toward a point |
 | Q / E | Previous / next formation |
 | T | Toggle tight spacing |
 | G | Toggle hold formation |

@@ -22,10 +22,10 @@ Press **Esc** to cancel an unfinished gesture. Releasing the mouse afterwards wi
 
 ## Siegeworks
 
-Select a crewed artillery piece to give its crew a fire zone. With RTS Command 0.1.0-beta.4 and Siegeworks 0.1.0-beta.12, recruits carrying arquebuses or hand cannons can also fire volleys. Select the shooters and draw a zone with **F**.
+Select a crewed artillery piece to give its crew a fire zone. With RTS Command 0.1.0-beta.5 and Siegeworks 0.1.0-beta.12, dismounted bowmen, crossbowmen and siege engineers can also fire volleys with arquebuses or hand cannons. Select the shooters and draw a zone with **F**.
 
 ## Aircraft
 
-On Forge 1.20.1, RTS Command 0.1.0-beta.4 supports [Immersive Aircrafts x Recruits Compat](https://www.curseforge.com/minecraft/mc-mods/immersive-aircrafts-x-recruits-compat). Select your pilots and draw a fire zone to start a five-minute attack mission. Press **K** with the pilots selected to call them off early.
+On Forge 1.20.1, RTS Command 0.1.0-beta.5 supports [Immersive Aircrafts x Recruits Compat](https://www.curseforge.com/minecraft/mc-mods/immersive-aircrafts-x-recruits-compat). Select your pilots and draw a fire zone to start a five-minute attack mission. Press **K** with the pilots selected to call them off early.
 
 Pilots fly within a circular target area. For an oval or rectangle, the shorter axis determines the diameter of that circle.

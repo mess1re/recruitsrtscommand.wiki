@@ -8,7 +8,7 @@ A plain right-click replaces the current route. To send a squad across a bridge 
 2. **Shift + right-click** the far end.
 3. **Shift + right-click** the village.
 
-If only the last point remains, check that you held Shift for every click after the first. In 0.1.0-beta.3 a delayed map update can also hide queued points. The display fix is in 0.1.0-beta.4.
+If only the last point remains, check that you held Shift for every click after the first. In 0.1.0-beta.3 a delayed map update can also hide queued points. The display fix is in 0.1.0-beta.5.
 
 A route can hold up to 128 waypoints. Once the queue is full, wait for the squad to reach a point before adding another.
 

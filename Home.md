@@ -8,7 +8,7 @@ Install [Villager Recruits](https://modrinth.com/mod/villager-recruits) 1.15.2 o
 
 **[0.1.0-beta.3](https://github.com/mess1re/recruitsrtscommand/releases/tag/0.1.0-beta.3)** runs on Minecraft 1.20.1 with Forge 47 or later.
 
-**0.1.0-beta.4 (in development)** requires [Architectury API](https://modrinth.com/mod/architectury-api) on both loaders.
+**0.1.0-beta.5 (in development)** requires [Architectury API](https://modrinth.com/mod/architectury-api) on both loaders.
 
 - Minecraft 1.20.1 with Forge 47.4.10+ and Architectury API 9.2.14+
 - Minecraft 1.21.1 with NeoForge 21.1 and Architectury API 13.0.11+
